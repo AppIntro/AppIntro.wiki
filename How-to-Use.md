@@ -42,16 +42,21 @@ public class MyIntro extends AppIntro {
         addSlide(AppIntroFragment.newInstance(title, description, image, background_colour));
 
         // OPTIONAL METHODS
+
         // Override bar/separator color
         setBarColor(Color.parseColor("#3F51B5"));
         setSeparatorColor(Color.parseColor("#2196F3"));
+        // SHOW or HIDE the statusbar
+        showStatusBar(true);
+        // Edit the color of the nav bar on Lollipop+ devices
+        setNavBarColor(Color.parseColor("#3F51B5"))
 
         // Hide Skip/Done button
         showSkipButton(false);
         showDoneButton(false);
 
         // Turn vibration on and set intensity
-        // NOTE: you will probably need to ask VIBRATE permesssion in Manifest
+        // NOTE: you will probably need to ask VIBRATE permisssion in Manifest
         setVibrate(true);
         setVibrateIntensity(30);
     }
