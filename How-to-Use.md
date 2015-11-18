@@ -15,8 +15,7 @@ dependencies {
 ## Set up Activity
 AppIntro offers two types of Intros for you to use.
 
-<p>Layout 1</p>
-<img src="https://github.com/PaoloRotolo/AppIntro/blob/master/art/intro.png" width="300">
-
-<p>Layout 2</p>
-<img src="https://github.com/PaoloRotolo/AppIntro/blob/master/art/layout2.png" width="300">
+| Tables        | Are           |
+| ------------- | ------------- |
+| Layout 1      | Layout 2      |
+|<img src="https://github.com/PaoloRotolo/AppIntro/blob/master/art/intro.png" width="300">|<img src="https://github.com/PaoloRotolo/AppIntro/blob/master/art/layout2.png" width="300">|
