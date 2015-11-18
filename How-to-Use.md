@@ -23,6 +23,4 @@ To use these layouts, simply create a new Activity that overrides AppIntro or Ap
 
 |Layout 1|Layout 2|
 |--------|--------|
-|```java
-test();
-```|Hi|
+|```test();```|Hi|
