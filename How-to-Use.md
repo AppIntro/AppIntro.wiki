@@ -1,4 +1,3 @@
-# How to Use AppIntro
 This will guide you through how to add AppIntro to your project and get set up.
 
 ## Add Gradle Dependency
