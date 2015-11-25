@@ -164,3 +164,46 @@ public class MyIntro extends AppIntro2 {
     }
 }
 ```
+
+## Show the Intro Once
+Below is an example of how to show the intro only once using SharedPreferences. The library doesn't come with support for this built in because it is up to the developer to handle how the intro is shown to users. This example launches from the MainActivity and a preference is stored to mark the activity as started before.
+
+``` java
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+
+    ...
+
+    //  Declare a new thread to do a preference check
+    Thread t = new Thread(new Runnable() {
+        @Override
+        public void run() {
+            //  Initialize SharedPreferences
+            SharedPreferences getPrefs = PreferenceManager
+                    .getDefaultSharedPreferences(getBaseContext());
+
+            //  Create a new boolean and preference and set it to true
+            boolean isFirstStart = getPrefs.getBoolean("firstStart", true);
+
+            //  If the activity has never started before...
+            if (isFirstStart) {
+
+                //  Launch app intro
+                Intent i = new Intent(MainActivity.this, DefaultIntro.class);
+                startActivity(i);
+
+                //  Make a new preferences editor
+                SharedPreferences.Editor e = getPrefs.edit();
+
+                //  Edit preference to make it false because we don't want this to run again
+                e.putBoolean("firstStart", false);
+
+                //  Apply changes
+                e.apply();
+            }
+        }
+    });
+
+    ...
+}
+```
