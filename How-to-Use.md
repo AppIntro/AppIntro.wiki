@@ -86,6 +86,7 @@ public class MyIntro extends AppIntro {
     @Override
     public void onDonePressed() {
       // Do something when users tap on Done button.
+      finish();
     }
 
     @Override
@@ -148,6 +149,7 @@ public class MyIntro extends AppIntro2 {
     @Override
     public void onDonePressed() {
       // Do something when users tap on Done button.
+      finish();
     }
 
     @Override
