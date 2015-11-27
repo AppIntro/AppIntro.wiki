@@ -2,4 +2,4 @@ Below is all of the methods available for the AppIntro and AppIntro2 classes. Th
 
 | Method               | Description     |
 | :------------------: | :-------------: |
-| addSlide(mFragment); |  |
+| addSlide(mFragment); | Pass your custom fragment here. For each time you call the method, a new slide will be added. |
