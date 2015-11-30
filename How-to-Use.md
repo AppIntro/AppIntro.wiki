@@ -160,6 +160,8 @@ public class MyIntro extends AppIntro2 {
 ```
 
 ## Add a Manifest Declaration
+Finally, declare your intro as an activity and you're done!
+
 ``` xml
 <activity android:name="com.example.example.intro"
     android:label="@string/app_intro" />
