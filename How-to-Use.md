@@ -159,6 +159,14 @@ public class MyIntro extends AppIntro2 {
 }
 ```
 
+## Add a Manifest Declaration
+``` xml
+<activity android:name="com.example.example.intro"
+    android:label="@string/app_intro" />
+```
+
+Do not declare the intro as your main app launcher unless you want the intro to launch every time your app starts. Down below is an example of how to launch the intro once from your main activity.
+
 ## Show the Intro Once
 Below is an example of how to show the intro only once using SharedPreferences. The library doesn't come with support for this built in because it is up to the developer to handle how the intro is shown to users. This example launches from the MainActivity and a preference is stored to mark the activity as started before.
 
