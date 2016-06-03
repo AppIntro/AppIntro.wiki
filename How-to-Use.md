@@ -25,9 +25,9 @@ Layout 1:
 ```java
 public class MyIntro extends AppIntro {
 
-    // Please DO NOT override onCreate. Use init
     @Override
-    public void init(Bundle savedInstanceState) {
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
 
         // Add your slide's fragments here
         // AppIntro will automatically generate the dots indicator and buttons.
@@ -101,9 +101,9 @@ Layout 2:
 ```java
 public class MyIntro extends AppIntro2 {
 
-    // Please DO NOT override onCreate. Use init
     @Override
-    public void init(Bundle savedInstanceState) {
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
 
         // Add your slide's fragments here
         // AppIntro will automatically generate the dots indicator and buttons.
