@@ -18,7 +18,7 @@ AppIntro offers two types of Intros for you to use.
 | :-------------: | :-------------: |
 |<img src="https://github.com/PaoloRotolo/AppIntro/blob/master/art/intro.png" width="300">|<img src="https://github.com/PaoloRotolo/AppIntro/blob/master/art/layout2.png" width="300">|
 
-To use these layouts, simply create a new Activity that overrides AppIntro or AppIntro2. Also note that you do not need to override onCreate because the library handles this for you. Just override init() and you'll be good. Here's code for each.
+To use these layouts, simply create a new Activity that overrides AppIntro or AppIntro2. Here's code for each.
 
 Layout 1:
 
