@@ -1,5 +1,3 @@
-# Using Custom Typefaces
-
 If you want to use custom Typefaces then there is a very small modification you have to do. But first you need to understand how is it used.
 
 **How is it implemented??**
