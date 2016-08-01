@@ -16,7 +16,7 @@ After
 ```java
 AppIntroFragment.newInstance(title,title_font_url, description,description_font_url, image, background_colour);
 ```
-That's it. Now you have custom typefaces to title & description text. If you wish to set no typeface to either texts then just add null/"" to use default font in place of title_font_url/description_font_url.
+That's it. Now you have custom typefaces to title & description text. If you wish to set no typeface to either texts then just add `null` to use default font in place of title_font_url/description_font_url.
 
 **Set typeface to Done & Skip button**
 
