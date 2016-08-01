@@ -17,24 +17,18 @@ public class MyIntro extends AppIntro {
     }
 
     @Override
-    public void onSkipPressed() {
-      // Do something when users tap on Skip button.
+    public void onSkipPressed(Fragment currentFragment) {
+        // Skip Logic. In case of Wizard Mode this callback denotes back button callback.
     }
 
     @Override
-    public void onNextPressed() {
-      // Do something when users tap on Next button.
+    public void onSlideChanged(@Nullable Fragment oldFragment, @Nullable Fragment newFragment) {
+        // Replaces onNextPressed() and onSlideChanged()
     }
 
     @Override
-    public void onDonePressed() {
-      // Do something when users tap on Done button.
-      finish();
-    }
-
-    @Override
-    public void onSlideChanged() {
-      // Do something when slide is changed
+    public void onDonePressed(Fragment currentFragment) {
+        // Finish logic
     }
 }
 ```
