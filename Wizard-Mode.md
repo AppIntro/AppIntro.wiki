@@ -1,3 +1,5 @@
+## Coming soon
+
 This is a new feature that has been requested by some developers to use AppIntro library to create setup wizards. By default the AppIntro layouts are initiated in Intro mode. To enable Wizard mode, we need to declare separately to enable wizard mode.
 In Wizard mode, you can freely navigate between the slides using bottom bar navigation, without losing the states of slide fragments. The Wizard mode is supported in both AppIntro & AppIntro2 layouts.
 
