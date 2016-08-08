@@ -20,7 +20,7 @@ public class MyIntro extends AppIntro {
 
     @Override
     public void onSkipPressed(Fragment currentFragment) {
-        // Skip Logic in Intro mode. In case of Wizard Mode this callback denotes back button callback, inside the wizard ;-).
+        super.onSkipPressed(currentFragment);
     }
 
     @Override
@@ -30,7 +30,7 @@ public class MyIntro extends AppIntro {
 
     @Override
     public void onDonePressed(Fragment currentFragment) {
-        // On done logic
+        super.onDonePressed(currentFragment);
     }
 }
 ```
