@@ -7,7 +7,7 @@ repositories {
 }
 
 dependencies {
-  compile 'com.github.paolorotolo:appintro:3.4.0'
+  compile 'com.github.paolorotolo:appintro:4.0.0'
 }
 ```
 
