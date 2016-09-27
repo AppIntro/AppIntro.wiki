@@ -50,7 +50,7 @@ public class MyIntro extends AppIntro {
         showStatusBar(true);
 
         // Edit the color of the nav bar on Lollipop+ devices
-        setNavBarColor(Color.parseColor("#3F51B5"))
+        setNavBarColor(Color.parseColor("#3F51B5"));
 
         // Hide Skip/Done button
         showSkipButton(false);
