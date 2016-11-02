@@ -164,6 +164,7 @@ Finally, declare your intro as an activity and you're done!
 
 ``` xml
 <activity android:name="com.example.example.intro"
+    android:noHistory="true" // remove possibility to back to intro after press done or skip
     android:label="@string/app_intro" />
 ```
 
