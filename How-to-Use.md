@@ -194,7 +194,12 @@ protected void onCreate(Bundle savedInstanceState) {
 
                 //  Launch app intro
                 Intent i = new Intent(MainActivity.this, DefaultIntro.class);
-                startActivity(i);
+
+                runOnUiThread(new Runnable() {
+                  @Override public void run() {
+                    startActivity(i);
+                  }
+                });
 
                 //  Make a new preferences editor
                 SharedPreferences.Editor e = getPrefs.edit();
