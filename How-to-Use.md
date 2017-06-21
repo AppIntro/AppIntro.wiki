@@ -193,7 +193,7 @@ protected void onCreate(Bundle savedInstanceState) {
             if (isFirstStart) {
 
                 //  Launch app intro
-                Intent i = new Intent(MainActivity.this, DefaultIntro.class);
+                final Intent i = new Intent(MainActivity.this, DefaultIntro.class);
 
                 runOnUiThread(new Runnable() {
                   @Override public void run() {
