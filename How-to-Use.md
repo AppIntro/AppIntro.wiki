@@ -1,13 +1,20 @@
 This will guide you through how to add AppIntro to your project and get set up.
 
-## Add Gradle Dependency
-```java
-repositories {
-    mavenCentral()
+### Add the JitPack repository to your build file
+###### Add it in your root build.gradle at the end of repositories:
+```gradle
+allprojects {
+    repositories {
+	...
+	maven { url 'https://jitpack.io' }
+    }
 }
+```
 
+### Add Gradle dependency
+```gradle
 dependencies {
-  compile 'com.github.paolorotolo:appintro:4.1.0'
+    compile 'com.github.apl-devs:appintro:v4.2.2'
 }
 ```
 
