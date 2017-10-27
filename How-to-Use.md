@@ -226,3 +226,16 @@ protected void onCreate(Bundle savedInstanceState) {
     ...
 }
 ```
+**If the above method is unclear or you're not able to implement the same, then try writing the following code which uses [SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences.html) in your MainActivity.java file**:-
+
+`public static final String MyPrefs = "MyPrefs"; // Initialising a pref variable`
+ 
+`/* In your onCreate method */`
+`SharedPreferences sp = getSharedPreferences(MyPrefs, Context.MODE_PRIVATE);`
+        `if (!sp.getBoolean("first", false)) {`
+            `SharedPreferences.Editor editor = sp.edit();`
+            `editor.putBoolean("first", true);`
+            `editor.apply();`
+            `Intent intent = new Intent(this, IntroActivity.class); // Call the AppIntro java class`
+            `startActivity(intent);`
+        `}`
