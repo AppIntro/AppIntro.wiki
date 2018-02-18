@@ -14,7 +14,7 @@ allprojects {
 ### Add Gradle dependency
 ```gradle
 dependencies {
-    compile 'com.github.apl-devs:appintro:v4.2.2'
+    compile 'com.github.apl-devs:appintro:v4.2.3'
 }
 ```
 
