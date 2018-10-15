@@ -21,6 +21,17 @@ AppIntroFragment.newInstance(title,title_font_url, description,description_font_
 ```
 That's it. Now you have custom typefaces to title & description text. If you wish to set no typeface to either texts then just add `null` to use default font in place of title_font_url/description_font_url.
 
+## Set custom Typeface by using `@FontRes`
+
+With the [Pull Request #590](https://github.com/paolorotolo/AppIntro/pull/590), now you will be able to **apply custom fonts** only by providing the `@FontRes` ID (obtained from `R.fonts.<font_name`).
+
+For achieving that, you can simply do:
+```java
+AppIntroFragment.newInstance("SlideTitle", R.font.raleway, "SlideDescription", R.font.raleway_semibold, R.drawable.image_dr, R.color.white);
+```
+
+This method is exactly the same for class ```AppIntro2Fragment```. If you inherit from class, you can perfectly use the **same methods** for applying custom fonts (you can put the `@FontRes` via `SliderPage` class methods).
+
 **Set typeface to Done & Skip button**
 
 If you wish to change the Typeface of Skip and Done Text in AppIntro layout, here is the way to do it.
