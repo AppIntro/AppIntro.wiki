@@ -1,4 +1,4 @@
-## Coming Soon 
+## Changing typefaces
 
 
 If you want to use custom Typefaces then there is a very small modification you have to do. But first you need to understand how is it used.
@@ -27,10 +27,26 @@ With the [Pull Request #590](https://github.com/paolorotolo/AppIntro/pull/590), 
 
 For achieving that, you can simply do:
 ```java
-AppIntroFragment.newInstance("SlideTitle", R.font.raleway, "SlideDescription", R.font.raleway_semibold, R.drawable.image_dr, R.color.white);
+@FontRes int titleTypeface = R.font.raleway;
+@FontRes int descriptionTypeface = R.font.raleway_semibold;
+AppIntroFragment.newInstance("SlideTitle", titleTypeface, "SlideDescription", descriptionTypeface,
+ R.drawable.image_dr, R.color.white);
 ```
 
-This method is exactly the same for class ```AppIntro2Fragment```. If you inherit from class, you can perfectly use the **same methods** for applying custom fonts (you can put the `@FontRes` via `SliderPage` class methods).
+Also, with `SliderPage` you can define that custom font by using the **provided methods** and/or **constructors**, as shown below:
+
+```java
+@FontRes int titleTypeface = R.font.raleway;
+@FontRes int descriptionTypeface = R.font.raleway_semibold;
+SliderPage sliderPage = new SliderPage();
+// All other params defined here
+// Define the typeface
+sliderPage.setTitleTypefaceFontRes(titleTypeface);
+sliderPage.setDescTypefaceFontRes(descriptionTypeface);
+AppIntroFragment.newInstance(sliderPage); // Recommended use constructor
+```
+
+This method is exactly the same for class ```AppIntro2Fragment```. If you inherit from class, you can perfectly use the **same methods** for applying custom fonts (you can put the `@FontRes` via `SliderPage` class methods as shown below).
 
 **Set typeface to Done & Skip button**
 
@@ -41,4 +57,8 @@ setSkipTextTypeface("OpenSans-Light.ttf"); // URL of font file in Assets folder.
 
 //To set custom typeface to Done button text.
 setDoneTextTypeface("OpenSans-Light.ttf"); // URL of font file in Assets folder.
+
+// From AppIntro version 5.1.0 you can use also this methods
+setSkipTextTypeface(R.font.arial);
+setDoneTextTypeface(R.font.roboto);
 ```
