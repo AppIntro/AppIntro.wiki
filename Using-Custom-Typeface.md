@@ -27,10 +27,14 @@ With the [Pull Request #590](https://github.com/paolorotolo/AppIntro/pull/590), 
 
 For achieving that, you can simply do:
 ```java
+String slideTitle = "Slide Title";
+String slideDesc = "Slide Description";
+@DrawableRes int image = R.drawable.image_first_slide;
+@ColorInt int backgroundColor = R.color.white;
 @FontRes int titleTypeface = R.font.raleway;
 @FontRes int descriptionTypeface = R.font.raleway_semibold;
-AppIntroFragment.newInstance("SlideTitle", titleTypeface, "SlideDescription", descriptionTypeface,
-                             R.drawable.image_dr, R.color.white);
+AppIntroFragment.newInstance(slideTitle, titleTypeface, slideDesc, 
+                             descriptionTypeface, image, backgroundColor);
 ```
 
 Also, with `SliderPage` you can define that custom font by using the **provided methods** and/or **constructors**, as shown below:
