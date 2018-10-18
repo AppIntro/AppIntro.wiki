@@ -30,7 +30,7 @@ For achieving that, you can simply do:
 @FontRes int titleTypeface = R.font.raleway;
 @FontRes int descriptionTypeface = R.font.raleway_semibold;
 AppIntroFragment.newInstance("SlideTitle", titleTypeface, "SlideDescription", descriptionTypeface,
- R.drawable.image_dr, R.color.white);
+                             R.drawable.image_dr, R.color.white);
 ```
 
 Also, with `SliderPage` you can define that custom font by using the **provided methods** and/or **constructors**, as shown below:
